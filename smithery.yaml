@@ -1,0 +1,12 @@
+runtime: "python3"
+
+startCommand:
+  type: "http"
+  command: "python"
+  args:
+    - "-m"
+    - "mentor_mcp"
+env:
+  MCP_TRANSPORT: "sse"
+  MCP_PORT: "8080"
+  MCP_HOST: "0.0.0.0"
